@@ -1,0 +1,9 @@
+{
+  "embedding": {
+    "dense": {
+      "backend": "local",
+      "model": "bge-small-zh-v1.5-f16",
+      "cache_dir": "~/.cache/openviking/models"
+    }
+  }
+}

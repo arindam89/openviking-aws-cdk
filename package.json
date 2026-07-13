@@ -1,0 +1,26 @@
+{
+  "name": "openviking-aws-cdk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AWS CDK TypeScript package to deploy OpenViking as a secure standalone MCP server",
+  "license": "MIT",
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf cdk.out dist",
+    "lint": "tsc --noEmit",
+    "synth": "cdk synth",
+    "deploy": "cdk deploy --require-approval never",
+    "destroy": "cdk destroy --force",
+    "test": "npm run lint"
+  },
+  "dependencies": {
+    "aws-cdk-lib": "^2.190.0",
+    "constructs": "^10.4.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.9",
+    "aws-cdk": "^2.1003.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.2"
+  }
+}
